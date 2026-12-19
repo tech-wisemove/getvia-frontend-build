@@ -1,0 +1,1 @@
+function e(e){return!e||typeof e!=`string`?!1:e.includes(`/api/uploads/`)}function t(){return`https://server.getvia.in/api`.replace(/\/api\/?$/,``).replace(/\/$/,``)}function n(n){if(!n||typeof n!=`string`)return``;let r=n.trim();if(!e(r))return r;let i=r.split(`/api/uploads/`).pop()?.split(`?`)[0]?.split(`#`)[0]?.trim();return i?`${t()}/api/uploads/${i}`:``}export{n as t};
