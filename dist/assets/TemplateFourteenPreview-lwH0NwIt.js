@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-S-ySWqyJ.js";import{i as t,o as n}from"./google-maps-Dmm2uAc5.js";import{TemplateFourteen as r}from"./TemplateFourteen-i7u3OTEL.js";var i=e(n(),1),a=t(),o=(0,i.memo)(function(){return(0,a.jsx)(r,{businessData:{}})});export{o as TemplateFourteenPreview};
